@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Вход</title>
+</head>
+<body>
+    <h1>Вход</h1>
+    <div>
+        {% csrf_token %}
+        <label>
+             <input type="text" placeholder="Логин" value="{{user.username}}">
+        </label>
+        <label>
+            <input type="text" placeholder="Пароль" value="{{user.password}}">
+        </label>
+        <button type="submit" value="{% url 'index' %}">Войти</button>
+
+    </div>
+</body>
+</html>
